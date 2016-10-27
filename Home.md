@@ -20,11 +20,11 @@ Application that combines quiz and bingo. Finished first person receives a rewar
 # Contents
 
 1. Enter your on-line ID. You can choose the role : server / client
- ![](file:///Users/JM/Downloads/KakaoTalk_Photo_2016-10-27-23-37-47.jpeg)
+
 2. You can generate or access to new room. By entering the IP address and port number to use.
 
 3. If you enter the room, you can see the entrance expression, and chat with clients.
-![](file:///Users/JM/Downloads/KakaoTalk_Photo_2016-10-27-23-37-54.jpeg)
+
 4. If connecting two or more people, the Start button released. After starting the game, locked Start button             again.
 
 5. As soon as you start, clients receive a dice number randomly. A large number, the head player.
