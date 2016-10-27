@@ -1,6 +1,5 @@
 # Title 
-** Three-Go**
-
+**Three-go**
 
 # Member information 
 
@@ -54,11 +53,11 @@ Application that combines quiz and bingo. Finished first person receives a rewar
 
 # required technology for implementation
 
-## Client-Server Networking
+**Client-Server Networking**
 Use socket api to connect client and server. Use thread to help clients’ game and communication.
-## Database algorithm
+**Database algorithm**
 Store, search, and use all game’s data. For example, quiz, information of client, game board.
-## GUI and JAVA script
+**GUI and JAVA script**
 For the overall design and events
 
 # roles of each member
@@ -73,12 +72,17 @@ programming
 
 # our timeline
 10/17 ~ 10/25 : Discuss about conception of topic and possibility
+
 10/26 ~ 10/27 : Make the PPT and presentation preparation.
+
 10/28 ~ 11/3 : 10 minute proposal meeting
+
 11/4 ~ 11/11 : Implement of forms of database
-11/12 ~ 11/18 : Implement of connecting server and client
-	       Design bingo game(GUI) and combine with database.
+
+11/12 ~ 11/18 : Implement of connecting server and client Design bingo game(GUI) and combine with database.
+
 11/19 ~ 11/25 : Adding chat-window functions.
+
 11/25 ~ 12/2 : Modify detailed rules and solve some errors.
-12/3 ~ 12/7 : Debug the application.
-	      Make the final PPT and presentation preparation.
+
+12/3 ~ 12/7 : Debug the application. Make the final PPT and presentation preparation.
