@@ -3,9 +3,9 @@
 
 # Member information 
 
-*    박재성 : 201232342, tmakdlfwotjd@naver.com
-*    유지민 : 201533656, hhhs1003@naver.com
-*    안연선 : 201533652, yeonsun0517@gmail.com
+*    박재성 : tmakdlfwotjd@naver.com
+*    유지민 : hhhs1003@naver.com
+*    안연선 : yeonsun0517@gmail.com
 
 # Main Goal 
 
